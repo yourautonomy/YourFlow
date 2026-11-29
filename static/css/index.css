@@ -1,0 +1,69 @@
+:root {
+  --crema: #FBF7F1;
+  --blanco: #FFFFFF;
+  --superficie: #EFE4D6;
+  --borde: #E5DCD0;
+  --texto: #2B2420;
+  --texto-suave: #6B5E55;
+  --acento: #B4532A;
+  --acento-hover: #973F1D;
+  --secundario: #0F6E6E;
+  --texto-sobre-secundario: #D5EDEA;
+
+  --font-titulos: 'Bricolage Grotesque', sans-serif;
+  --font-texto: 'Nunito Sans', sans-serif;
+}
+
+*{
+margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+header .container{
+max-width: 100%;
+display: flex;
+align-items:center;
+justify-content:space-between;
+padding: 15px;
+}
+
+.container .container-options{
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+#logo-head{
+  width: auto;
+  height: 75px;
+}
+
+.container .container-login{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.container-options a,
+.container-login a{
+  font-family: var(--font-texto);
+  text-decoration: none;
+  color: var(--secundario);
+  font-weight: 700;
+  font-size: 20px;
+}
+
+#login-sesion{
+ display: inline-flex;          
+  align-items: center;         
+  justify-content: center;
+  min-height: 44px;       
+  padding: 0 20px;
+  background-color: var(--secundario);
+  color: var(--blanco);
+  border-radius: 15px;
+  font-weight: 700;
+}
