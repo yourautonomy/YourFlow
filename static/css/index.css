@@ -67,3 +67,27 @@ padding: 15px;
   border-radius: 15px;
   font-weight: 700;
 }
+
+
+/*Hero section*/
+.hero{
+  background-color: var(--secundario);
+}
+
+.hero__container{
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+.hero__eyebrow{
+  font-size: 20px;
+  font-family: var(--font-texto);
+}
+
+.hero__title{
+  
+}
