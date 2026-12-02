@@ -69,25 +69,94 @@ padding: 15px;
 }
 
 
-/*Hero section*/
-.hero{
+/* Hero section */
+.hero {
   background-color: var(--secundario);
+  color: var(--blanco);              /* texto claro sobre el verde */
 }
 
-.hero__container{
+.hero__container {
   min-height: 60vh;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  flex-direction: column;
   text-align: center;
+  gap: 32px;                         /* separa el bloque de texto de los botones */
+  padding: 48px 24px;
 }
 
-.hero__eyebrow{
+/* El papá del eyebrow, título y subtítulo: aquí va el gap */
+.hero__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  max-width: 760px;
+}
+
+.hero__eyebrow {
   font-size: 20px;
-  font-family: var(--font-texto);
+  font-weight: 700;
+  color: var(--texto-sobre-secundario);
 }
 
-.hero__title{
-  
+.hero__title {
+  font-family: var(--font-titulos);
+  font-size: 45px;
+  line-height: 1.1;
+}
+
+.hero__title_point {
+  color: var(--acento);
+}
+
+.hero__subtitle {
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+/* El papá de los botones: aquí va el gap */
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  padding: 0 28px;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.btn--primary {
+  background: var(--acento);
+  color: var(--blanco);
+}
+
+.btn--secondary {
+  background: transparent;
+  color: var(--blanco);
+  border-color: var(--blanco);
+}
+/*Cajas container*/
+.cajas__container{
+  min-height: 90vh;
+  align-items: center;
+  gap: 10px;
+  padding: 15px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.caja{
+  border: solid;
+  min-height: 70vh;
 }
