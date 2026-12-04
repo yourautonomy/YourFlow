@@ -157,6 +157,40 @@ padding: 15px;
 }
 
 .caja{
-  border: solid;
+  border: none;
   min-height: 70vh;
+  border-radius: 15px;
+  display: flex;
+  align-items: flex-end;
+    text-align: center;
+    justify-content: center;
+    padding: 10px;
+    font-size:20px;
+    font-family: var(--font-texto);
+    color:var(--texto);
+     background-color: #FBF7F1;
+}
+
+#uno{
+  background-image: url("/static/img/analiticas.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain; 
+   
+}
+
+#dos{
+  background-image: url("/static/img/control.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain; 
+   
+}
+
+#tres{
+  background-image: url("/static/img/crm.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain; 
+   
 }
